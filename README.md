@@ -1,2 +1,2 @@
 # bernardoimoveis-site
-Site institucional - Bernardo Marques | Corretor de móveis
+Site institucional - Bernardo Marques | Corretor de imóveis
