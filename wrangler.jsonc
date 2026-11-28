@@ -1,0 +1,9 @@
+{
+  "name": "bernardoimoveis-site",
+  "compatibility_date": "2026-11-28",
+  "assets": {
+    "directory": "."
+  },
+  "workers_dev": false,
+  "preview_urls": false
+}
