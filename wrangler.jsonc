@@ -4,6 +4,9 @@
   "assets": {
     "directory": "."
   },
+  "routes": [
+    { "pattern": "www.bernardoimoveis.com/*", "zone_name": "bernardoimoveis.com" }
+  ],
   "workers_dev": false,
   "preview_urls": false
 }
